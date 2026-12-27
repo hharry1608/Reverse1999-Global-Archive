@@ -1,0 +1,134 @@
+{
+  "version": "3.9.0",
+  "files": 20554,
+  "asset_bytes": 13038536749,
+  "zip_bytes": 12873259119,
+  "volumes": [
+    {
+      "filename": "Reverse1999-Global-3.9.0-Origin-en-001.zip",
+      "category": "Origin",
+      "language": "en",
+      "files": 590,
+      "asset_bytes": 300798582,
+      "zip_bytes": 300954271,
+      "sha256": "ac3d46f61edc584fc39bec4a7458d7a9e2f5d70da974c148d95075d07a39f283"
+    },
+    {
+      "filename": "Reverse1999-Global-3.9.0-Decoded-en-001.zip",
+      "category": "Decoded",
+      "language": "en",
+      "files": 9716,
+      "asset_bytes": 331850880,
+      "zip_bytes": 334560391,
+      "sha256": "407c20679e7fa4e3266901d679090d914cea9780e0a9a616458141f61cfb2eb0"
+    },
+    {
+      "filename": "Reverse1999-Global-3.9.0-Text-multilingual-001.zip",
+      "category": "Text",
+      "language": "multilingual",
+      "files": 4465,
+      "asset_bytes": 212864447,
+      "zip_bytes": 43203217,
+      "sha256": "3b69e24dbdc133071a4dd98ea4e69ec46595c55861a9c95597c9fc302c92b3a9"
+    },
+    {
+      "filename": "Reverse1999-Global-3.9.0-Image-shared-001.zip",
+      "category": "Image",
+      "language": "shared",
+      "files": 1039,
+      "asset_bytes": 1256211342,
+      "zip_bytes": 1256452748,
+      "sha256": "c890f00bd2ea3f9e456dba1fb6f4cff0f707780e10838dd503a436db94a2815e"
+    },
+    {
+      "filename": "Reverse1999-Global-3.9.0-Image-shared-002.zip",
+      "category": "Image",
+      "language": "shared",
+      "files": 1686,
+      "asset_bytes": 1252889439,
+      "zip_bytes": 1253300634,
+      "sha256": "9ff1eb0e0b24818f5d291b9e732ed4efeac13db4a82ffcb5cc189a5476f53025"
+    },
+    {
+      "filename": "Reverse1999-Global-3.9.0-Image-shared-003.zip",
+      "category": "Image",
+      "language": "shared",
+      "files": 353,
+      "asset_bytes": 1256379355,
+      "zip_bytes": 1256484185,
+      "sha256": "1570cfacbb72ca9ea5ebb5e8c3f5a3fc3ed1d7c45d613661869356306a93d852"
+    },
+    {
+      "filename": "Reverse1999-Global-3.9.0-Image-shared-004.zip",
+      "category": "Image",
+      "language": "shared",
+      "files": 349,
+      "asset_bytes": 1253926603,
+      "zip_bytes": 1254027858,
+      "sha256": "1f09ba6dfa3c6782e67833193e366e2fd6e67020f6cd59023b447ced701bad3b"
+    },
+    {
+      "filename": "Reverse1999-Global-3.9.0-Image-shared-005.zip",
+      "category": "Image",
+      "language": "shared",
+      "files": 303,
+      "asset_bytes": 1256844031,
+      "zip_bytes": 1256931586,
+      "sha256": "ecd14f3b8fb8e4167def7e1d51d9390c9175a981617390b774ee585cf3596def"
+    },
+    {
+      "filename": "Reverse1999-Global-3.9.0-Image-shared-006.zip",
+      "category": "Image",
+      "language": "shared",
+      "files": 292,
+      "asset_bytes": 1254553518,
+      "zip_bytes": 1254636161,
+      "sha256": "9ec8d98a88b3896c4e813d9e1b8e13ed0b3e5837d32ed7165af3df318991b8ff"
+    },
+    {
+      "filename": "Reverse1999-Global-3.9.0-Image-shared-007.zip",
+      "category": "Image",
+      "language": "shared",
+      "files": 336,
+      "asset_bytes": 1256003115,
+      "zip_bytes": 1256096223,
+      "sha256": "8be9d413997319b7115e0b0f67c98fa8e81cb3962b650434f726d4e1e3f2c84c"
+    },
+    {
+      "filename": "Reverse1999-Global-3.9.0-Image-shared-008.zip",
+      "category": "Image",
+      "language": "shared",
+      "files": 225,
+      "asset_bytes": 588495274,
+      "zip_bytes": 588555214,
+      "sha256": "0b359d379656c2e86e5504212c20bc9fd906a128cdb3ee9112a28b06fe4d6400"
+    },
+    {
+      "filename": "Reverse1999-Global-3.9.0-Live2D-shared-001.zip",
+      "category": "Live2D",
+      "language": "shared",
+      "files": 569,
+      "asset_bytes": 1255087558,
+      "zip_bytes": 1255250018,
+      "sha256": "1b7471f39581f0abe67280203de48705dc13d3201f5b29ed3fa736127f9fc07e"
+    },
+    {
+      "filename": "Reverse1999-Global-3.9.0-Live2D-shared-002.zip",
+      "category": "Live2D",
+      "language": "shared",
+      "files": 510,
+      "asset_bytes": 1247572520,
+      "zip_bytes": 1247712962,
+      "sha256": "d5d4c66cd392a27b6aab9ad8547c6dc64039b3e39959ee891d32415f4c3c77f2"
+    },
+    {
+      "filename": "Reverse1999-Global-3.9.0-Live2D-shared-003.zip",
+      "category": "Live2D",
+      "language": "shared",
+      "files": 121,
+      "asset_bytes": 315060085,
+      "zip_bytes": 315093651,
+      "sha256": "c827033cb8721959240e6af785f2638f2c0b5899fae34176b9ec904ca26fd20c"
+    }
+  ]
+}
