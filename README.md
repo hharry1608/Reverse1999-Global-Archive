@@ -7,6 +7,23 @@ Unofficial archive. Sound effects and music are excluded. No additional rights a
 
 This unofficial collection contains 20,554 reviewed files from the Windows Global client 3.9.0. Directory conventions follow [Yu-Misaka/Reverse1999-OST](https://github.com/Yu-Misaka/Reverse1999-OST). The game assets were sourced locally.
 
+## 分类浏览 · Browse collections
+
+**[搜索全部分类与在线预览](https://hharry1608.github.io/Reverse1999-Global-Archive/)**　·　**[下载原有 14 个 ZIP 分卷](https://github.com/hharry1608/Reverse1999-Global-Archive/releases/tag/v3.9.0)**
+
+| 分库 | 内容 | 单个素材 | 整包 |
+| --- | --- | --- | --- |
+| [英语语音 · Voice](https://github.com/hharry1608/Reverse1999-Global-Voice) | 590 个原始 BNK，9,716 条 MP3 | [在线试听](https://hharry1608.github.io/Reverse1999-Global-Archive/#Voice) · [角色](https://github.com/hharry1608/Reverse1999-Global-Voice/tree/main/Decoded/en/Character) · [活动](https://github.com/hharry1608/Reverse1999-Global-Voice/tree/main/Decoded/en/Activity) · [剧情](https://github.com/hharry1608/Reverse1999-Global-Voice/tree/main/Decoded/en/Plot) | [MP3](https://github.com/hharry1608/Reverse1999-Global-Archive/releases/download/v3.9.0/Reverse1999-Global-3.9.0-Decoded-en-001.zip) · [BNK](https://github.com/hharry1608/Reverse1999-Global-Archive/releases/download/v3.9.0/Reverse1999-Global-3.9.0-Origin-en-001.zip) |
+| [五语剧情 · Story](https://github.com/hharry1608/Reverse1999-Global-Story) | 2,232 组剧情和步骤，1 份场景索引 | [切换语言阅读](https://hharry1608.github.io/Reverse1999-Global-Archive/#Story) · [按编号查找](https://github.com/hharry1608/Reverse1999-Global-Story/tree/main/Index) | [JSON](https://github.com/hharry1608/Reverse1999-Global-Archive/releases/download/v3.9.0/Reverse1999-Global-3.9.0-Text-multilingual-001.zip) |
+| [图片 · Image](https://github.com/hharry1608/Reverse1999-Global-Image) | 4,583 张 PNG | [预览](https://hharry1608.github.io/Reverse1999-Global-Archive/#Image) · [剧情 CG](https://github.com/hharry1608/Reverse1999-Global-Image/tree/main/Image/storybg/story_atcg) · [背景](https://github.com/hharry1608/Reverse1999-Global-Image/tree/main/Image/storybg/story_bg) · [头像](https://github.com/hharry1608/Reverse1999-Global-Image/tree/main/Image/headicon) | [8 卷](https://github.com/hharry1608/Reverse1999-Global-Archive/releases/tag/v3.9.0) |
+| [角色模型 · Live2D](https://github.com/hharry1608/Reverse1999-Global-Live2D) | 284 个 MOC3，916 张贴图 | [预览贴图](https://hharry1608.github.io/Reverse1999-Global-Archive/#Live2D) · [模型目录](https://github.com/hharry1608/Reverse1999-Global-Live2D/tree/main/Live2D) | [3 卷](https://github.com/hharry1608/Reverse1999-Global-Archive/releases/tag/v3.9.0) |
+
+- **找单个文件**　先选分类，再按文件名、角色编号或剧情标题搜索。点「下载单个文件」即可保存，也可以在 GitHub 文件页点击 **Download raw file**。剧情含剧透。
+- **试听语音**　在语音库打开任一录音目录，点击曲目旁的「播放」。也可在播放器输入 `hero3010` 等编号。原始 BNK 和同组 MP3 可相互查找。
+- **查找原始路径**　分库保留文件名和内容。MP3 增加语音包子目录，剧情按 ID 前两位归档。[manifest.tsv](manifest.tsv) 记录 ZIP 内的原路径。各分库的 `catalog.json` 依次列出分库路径、字节数、剧情标题（如有）及分卷名。
+
+Choose a collection, then search for an ID, title or filename. The GitHub Pages viewer plays MP3 clips, displays PNGs and shows dialogue in five languages. For the original bytes, use **Download raw file** on GitHub. The original v3.9.0 release and its checksums remain available below.
+
 ## Download and verify
 
 Open Releases and select v3.9.0. Each ZIP can be opened independently. Keep each volume in its own directory while checking its contents. Every volume contains a copy of NOTICE.txt and its own SHA256SUMS. Preserve the original relative paths if you combine verified files.
